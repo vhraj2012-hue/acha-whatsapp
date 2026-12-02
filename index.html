@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#1F3A5F">
+<title>Acha whatsapp</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css?v=202612020703">
+</head>
+<body>
+
+<section id="login" hidden>
+  <div class="login-card">
+    <img src="icons/icon-192.png" alt="" class="logo">
+    <h1>Acha whatsapp</h1>
+    <p class="sub">One-time setup for this phone</p>
+    <div id="who" class="who">
+      <button class="big" data-email="acha@example.com">This is Acha's phone</button>
+      <button class="big secondary" data-email="harish@example.com">This is Harish's phone</button>
+    </div>
+    <form id="login-form" hidden>
+      <p id="login-who" class="login-who"></p>
+      <input id="password" type="password" placeholder="Password" autocomplete="current-password" required>
+      <button id="login-submit" class="big" type="submit">Sign in</button>
+      <button id="login-back" class="link" type="button">Back</button>
+      <p id="login-error" class="error" role="alert"></p>
+    </form>
+  </div>
+</section>
+
+<section id="greeting" hidden>
+  <div class="greet-card">
+    <div class="cake" aria-hidden="true">🎂</div>
+    <h1>Happy Birthday, Acha!</h1>
+    <p>This app is just for the two of us.</p>
+    <p>Type a message below and it comes straight to my phone.</p>
+    <p class="from">— Harish</p>
+    <button id="greeting-start" class="big">Start chatting</button>
+  </div>
+</section>
+
+<section id="chat" hidden>
+  <header class="bar">
+    <div id="avatar" class="avatar" aria-hidden="true">A</div>
+    <div class="who-line">
+      <div id="other-name" class="name"></div>
+      <div id="status" class="status"></div>
+    </div>
+    <button id="menu-btn" class="icon-btn" aria-label="Settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/></svg>
+    </button>
+  </header>
+  <div id="install" class="banner" hidden><span>Add Acha whatsapp to this phone's home screen.</span><button id="install-btn">Install</button></div>
+  <div id="banner" class="banner" hidden></div>
+  <main id="messages" aria-live="polite"></main>
+  <footer class="composer">
+    <textarea id="input" rows="1" placeholder="Message" aria-label="Message"></textarea>
+    <button id="send" class="send" aria-label="Send" disabled>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.4 20.4l17.4-7.5a1 1 0 0 0 0-1.8L3.4 3.6a.9.9 0 0 0-1.2 1.1L4.1 11l9.4 1-9.4 1-1.9 6.3a.9.9 0 0 0 1.2 1.1z" fill="currentColor"/></svg>
+    </button>
+  </footer>
+  <div id="menu" class="sheet" hidden>
+    <div class="sheet-card">
+      <h2>Text size</h2>
+      <div class="sizes">
+        <button data-size-btn="normal">Normal</button>
+        <button data-size-btn="large">Large</button>
+        <button data-size-btn="xlarge">Extra large</button>
+      </div>
+      <p class="sample">Messages will look like this.</p>
+      <p id="version" class="version"></p>
+      <button id="menu-close" class="big">Done</button>
+    </div>
+  </div>
+</section>
+
+<script src="app.js?v=202612020703"></script>
+</body>
+</html>
