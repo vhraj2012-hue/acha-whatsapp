@@ -1,12 +1,12 @@
 // Acha whatsapp service worker: offline app shell + notifications.
-const CACHE = 'acha-202612020723';
+const CACHE = 'acha-202612020754';
 const SUPABASE_URL = 'https://dizmvycabxrbdfnckvwx.supabase.co';
 const SUPABASE_KEY = 'sb_publishable_xLRzt-vpP5xVNHVUOyu45w_yc_H5Wl2';
 const SHELL = [
   './',
   'index.html',
-  'styles.css?v=202612020723',
-  'app.js?v=202612020723',
+  'styles.css?v=202612020754',
+  'app.js?v=202612020754',
   'manifest.webmanifest',
   'icons/icon-192.png',
   'icons/icon-512.png',

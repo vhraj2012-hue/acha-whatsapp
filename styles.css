@@ -142,3 +142,7 @@ html[data-size="large"] .meta, html[data-size="xlarge"] .meta { font-size: 14px;
 .sizes button.on { border-color: var(--marigold); background: #fff4e3; font-weight: 600; }
 .sample { font-size: var(--fs); margin: 16px 0 6px; }
 .version { color: var(--muted); font-size: 13px; margin: 6px 0 16px; }
+
+.notif-status { font-size: 15px; line-height: 1.5; color: var(--ink); background: #f5f7fa; border-radius: 12px; padding: 10px 12px; margin: 0 0 10px; overflow-wrap: anywhere; }
+.sheet-card h2 + .notif-status { margin-top: 0; }
+.sheet-card .big.secondary { margin-bottom: 4px; }
